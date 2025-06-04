@@ -1,0 +1,9 @@
+| **Role**                   | **Responsibilities**                                                                 | **Ideal Skills / Tools**                                   | **Required?** | **Name** |
+|----------------------------|----------------------------------------------------------------------------------------|-------------------------------------------------------------|---------------|----------|
+| **Computer Vision Engineer** | Implement real-time gesture, hand, and pose detection (on mobile)                   | MediaPipe, TensorFlow Lite, MoveNet, OpenCV *(optional)*    | ✅             | —        |
+| **Mobile App Developer**     | Build the app container, integrate camera, display VFX, trigger SFX                 | Swift (iOS) / Kotlin (Android) / Flutter                     | ✅             | —        |
+| **VFX Designer / Developer** | Create or integrate real-time visual effects (e.g. lightsaber, memes, overlays)     | Unity VFX / Lottie / WebGL / Native UI FX                   | ✅             | —        |
+| **Audio Programmer**         | Integrate and trigger SFX based on gesture recognition                              | FMOD / Wwise / native audio APIs / Unity Audio              | ✅             | —        |
+| **UX/UI Designer**           | Design minimal interface for testing / recording MVP gestures                       | Figma, Adobe XD, mobile UX best practices                   | Optional      | **Noam** |
+| **Technical Project Lead**   | Oversee architecture, integrate modules, ensure gesture → FX pipeline works         | Full-stack or mobile lead dev                               | Optional      | **Noam** |
+| **QA / Test Engineer**       | Test accuracy of gesture triggers, performance on different phones                  | Mobile testing tools, logging, analytics                    | Optional      | **Noam** |
