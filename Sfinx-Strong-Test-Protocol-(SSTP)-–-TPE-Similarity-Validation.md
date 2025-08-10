@@ -1,5 +1,3 @@
-# Sfinx Strong Test Protocol (SSTP) – TPE Similarity Validation
-
 ## Purpose
 
 The **Sfinx Strong Test Protocol (SSTP)** is designed to rigorously validate whether the Sfinx evaluation algorithm can **correctly identify candidates similar to a benchmark Top Performing Engineer (TPE)**.  
